@@ -88,3 +88,5 @@ footer { padding: 22px 0; color: #cbd7e7; background: #101e34; font-size: .8rem;
   .snapshot-card, tr { transition: transform .18s ease, box-shadow .18s ease; }
   .snapshot-card:hover, tr:hover { transform: translateY(-2px); box-shadow: 0 9px 22px rgba(31,45,73,.08); }
 }
+
+.news-link { display: inline-block; margin-top: 14px; color: #8cf1db; font-weight: 700; }

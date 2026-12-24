@@ -1,0 +1,484 @@
+{
+  "companies": {
+    "NVDA": {
+      "name": "Nvidia",
+      "currency": "USD",
+      "history": "https://stockanalysis.com/stocks/nvda/history/"
+    },
+    "AMSC": {
+      "name": "American Superconductor",
+      "currency": "USD",
+      "history": "https://stockanalysis.com/stocks/amsc/history/"
+    },
+    "ASML": {
+      "name": "ASML",
+      "currency": "EUR",
+      "history": "https://stockanalysis.com/quote/ams/ASML/history/"
+    },
+    "BKNG": {
+      "name": "Booking Holdings",
+      "currency": "USD",
+      "history": "https://stockanalysis.com/stocks/bkng/history/"
+    },
+    "DAL": {
+      "name": "Delta Air Lines",
+      "currency": "USD",
+      "history": "https://stockanalysis.com/stocks/dal/history/"
+    },
+    "EXPE": {
+      "name": "Expedia Group",
+      "currency": "USD",
+      "history": "https://stockanalysis.com/stocks/expe/history/"
+    },
+    "GFUZ": {
+      "name": "General Fusion",
+      "currency": "USD",
+      "history": "https://stockanalysis.com/stocks/gfuz/history/"
+    },
+    "INTC": {
+      "name": "Intel",
+      "currency": "USD",
+      "history": "https://stockanalysis.com/stocks/intc/history/"
+    },
+    "MU": {
+      "name": "Micron",
+      "currency": "USD",
+      "history": "https://stockanalysis.com/stocks/mu/history/"
+    },
+    "PDD": {
+      "name": "PDD Holdings",
+      "currency": "USD",
+      "history": "https://stockanalysis.com/stocks/pdd/history/"
+    },
+    "SNDK": {
+      "name": "Sandisk",
+      "currency": "USD",
+      "history": "https://stockanalysis.com/stocks/sndk/history/"
+    },
+    "TSFA": {
+      "name": "TSMC",
+      "currency": "EUR",
+      "history": "https://stockanalysis.com/quote/fra/TSFA/history/"
+    },
+    "TSLA": {
+      "name": "Tesla",
+      "currency": "USD",
+      "history": "https://stockanalysis.com/stocks/tsla/history/"
+    },
+    "XPEV": {
+      "name": "XPeng",
+      "currency": "USD",
+      "history": "https://stockanalysis.com/stocks/xpev/history/"
+    }
+  },
+  "editions": [
+    {
+      "date": "2026-12-24",
+      "closeDate": "2026-12-23",
+      "quotes": {
+        "NVDA": {
+          "close": 140.81,
+          "change": 4.36,
+          "trend": [125.57, 127.53, 123.62, 119.22, 123.28, 137.77, 141.22, 141.44, 134.93, 140.81]
+        },
+        "AMSC": {
+          "close": 25.64,
+          "change": -0.39,
+          "trend": [23.35, 23.98, 23.55, 23.43, 24.81, 26.54, 26.61, 26.13, 25.74, 25.64]
+        },
+        "ASML": {
+          "close": 1262.2,
+          "change": 0.65,
+          "trend": [1185, 1214.8, 1214.6, 1197.4, 1226, 1299, 1322.6, 1295.4, 1254, 1262.2]
+        },
+        "BKNG": {
+          "close": 151.22,
+          "change": -1.05,
+          "trend": [151.58, 155.47, 151.4, 146.51, 146.09, 148.21, 153.22, 151.25, 152.83, 151.22]
+        },
+        "DAL": {
+          "close": 83.6,
+          "change": 1.59,
+          "trend": [80.16, 85.58, 81.72, 80.37, 79.4, 80.11, 81.65, 82.21, 82.29, 83.6]
+        },
+        "EXPE": {
+          "close": 233.08,
+          "change": -2.55,
+          "trend": [248.29, 256.17, 240.74, 228.86, 229.88, 233.66, 234.95, 236.78, 239.17, 233.08]
+        },
+        "GFUZ": {
+          "close": 5.15,
+          "change": 10.04,
+          "trend": [3.83, 4.16, 4.78, 4.79, 4.78, 4.53, 4.12, 4.43, 4.68, 5.15]
+        },
+        "INTC": {
+          "close": 58,
+          "change": 1.99,
+          "trend": [53.28, 54.65, 51.86, 51.32, 53.65, 58.59, 58.8, 59.2, 56.87, 58]
+        },
+        "MU": {
+          "close": 771.03,
+          "change": -0.37,
+          "trend": [709.77, 756.75, 739.65, 743.26, 801.79, 859.81, 806.37, 800, 773.92, 771.03]
+        },
+        "PDD": {
+          "close": 89.88,
+          "change": 0.62,
+          "trend": [87.46, 91.52, 86.08, 87.45, 86.53, 86.29, 87.51, 87.74, 89.33, 89.88]
+        },
+        "SNDK": {
+          "close": 87.32,
+          "change": 1.13,
+          "trend": [85.43, 85.59, 86.2, 82.25, 92.01, 96.55, 92.32, 91.85, 86.34, 87.32]
+        },
+        "TSFA": {
+          "close": 322.5,
+          "change": -0.46,
+          "trend": [304, 308, 304, 296, 310, 332.5, 335, 331, 324, 322.5]
+        },
+        "TSLA": {
+          "close": 394.02,
+          "change": 0.47,
+          "trend": [347.87, 349.17, 362.57, 366.18, 363.56, 376.03, 393.33, 391.54, 392.16, 394.02]
+        },
+        "XPEV": {
+          "close": 9.47,
+          "change": -4.34,
+          "trend": [8.54, 8.91, 9.22, 8.91, 8.62, 8.82, 9.35, 10.08, 9.9, 9.47]
+        }
+      },
+      "stories": [
+        {
+          "companies": [
+            "NVDA",
+            "TSFA",
+            "MU"
+          ],
+          "industries": [
+            "AI & semiconductors",
+            "Chipmaking equipment & foundries",
+            "Memory & storage"
+          ],
+          "type": "Company",
+          "status": "Unconfirmed",
+          "headline": "SpaceX could spend $250 billion on Nvidia chips in 2027",
+          "development": "The New York Times reported that SpaceX could become Nvidia’s largest customer next year. Neither company has confirmed the purchase figure.",
+          "impact": "Mixed",
+          "implication": "A purchase of this size could lift demand for TSMC wafers and Micron memory. Nvidia would also depend more heavily on one buyer.",
+          "sources": [
+            {
+              "label": "MarketWatch",
+              "date": "2026-12-23",
+              "url": "https://www.marketwatch.com/story/elon-musks-spacex-is-reportedly-buying-250-billion-of-nvidia-chips-wall-street-isnt-celebrating-yet-72a75639"
+            },
+            {
+              "label": "Investing.com",
+              "date": "2026-12-23",
+              "url": "https://www.investing.com/news/stock-market-news/why-is-space-exploration-technologies-stock-surging-today-93CH-5102593"
+            }
+          ]
+        },
+        {
+          "companies": [
+            "AMSC",
+            "NVDA"
+          ],
+          "industries": [
+            "Superconductivity & grid technology",
+            "AI & semiconductors"
+          ],
+          "type": "Industry",
+          "status": "Proposal",
+          "headline": "PJM watchdog calls for limits on new data centre connections",
+          "development": "PJM’s capacity auction fell 16 GW short of its reliability target. The independent market monitor urged PJM to pause new connections where supply is insufficient.",
+          "impact": "Mixed",
+          "implication": "A pause could delay orders for AMSC power equipment and Nvidia servers. The capacity shortfall alone does not establish demand for superconducting cables.",
+          "sources": [
+            {
+              "label": "OilPrice",
+              "date": "2026-12-23",
+              "url": "https://oilprice.com/Latest-Energy-News/World-News/PJM-Watchdog-Wants-Data-Center-Hookups-Stopped-Immediately.html"
+            }
+          ]
+        },
+        {
+          "companies": [
+            "PDD",
+            "XPEV",
+            "TSLA",
+            "ASML"
+          ],
+          "industries": [
+            "E-commerce",
+            "EVs & autonomous driving",
+            "Chipmaking equipment & foundries"
+          ],
+          "type": "Industry",
+          "status": "Confirmed",
+          "headline": "US and China extend their trade truce by six months",
+          "development": "The two countries agreed to keep tariff limits and critical mineral supplies in place through 10 July 2027. Chip export controls remain a separate issue.",
+          "impact": "Positive",
+          "implication": "More predictable tariffs could help PDD plan cross-border sales. Continued access to critical minerals could reduce supply risks for EV makers. ASML still faces export restrictions.",
+          "sources": [
+            {
+              "label": "Reuters via Taiwan News",
+              "date": "2026-12-24",
+              "url": "https://www.taiwannews.com.tw/news/6492615"
+            }
+          ]
+        },
+        {
+          "companies": [
+            "TSLA",
+            "XPEV"
+          ],
+          "industries": [
+            "EVs & autonomous driving"
+          ],
+          "type": "Company",
+          "status": "Company statement",
+          "headline": "Tesla delivers its first Cybercab to a private customer",
+          "development": "Elon Musk said Tesla had delivered a Cybercab outside its own fleet. US regulators are investigating whether the vehicle meets federal safety requirements.",
+          "impact": "Mixed",
+          "implication": "Outside sales could open a new revenue stream for Tesla and put pressure on rivals such as XPeng. Regulatory findings could limit deployment.",
+          "sources": [
+            {
+              "label": "Reuters via Investing.com",
+              "date": "2026-12-23",
+              "url": "https://www.investing.com/news/stock-market-news/tesla-delivers-first-cybercab-to-private-customer-amid-us-scrutiny-5102723"
+            }
+          ]
+        },
+        {
+          "companies": [
+            "MU",
+            "SNDK"
+          ],
+          "industries": [
+            "Memory & storage"
+          ],
+          "type": "Industry",
+          "status": "Market report",
+          "headline": "High-bandwidth memory sells out as spot DRAM prices fall",
+          "development": "TrendForce reported that suppliers had allocated all available high-bandwidth memory capacity. Buyers held back on conventional DRAM as sellers cleared inventory.",
+          "impact": "Mixed",
+          "implication": "Micron could benefit from tight supply of AI memory. Sandisk sells NAND flash, so the same pricing gains may not reach its storage business.",
+          "sources": [
+            {
+              "label": "TrendForce",
+              "date": "2026-12-23",
+              "url": "https://www.trendforce.com/research/download/RP261223GF"
+            }
+          ]
+        },
+        {
+          "companies": [
+            "BKNG",
+            "EXPE",
+            "INTC",
+            "GFUZ"
+          ],
+          "industries": [
+            "Online travel",
+            "AI & semiconductors",
+            "Fusion energy"
+          ],
+          "type": "Industry",
+          "status": "Confirmed",
+          "headline": "US consumer prices rose 3.8% in November from a year earlier",
+          "development": "The US personal consumption expenditures price index rose 3.8% year over year. Excluding food and energy, the increase was 3.4%.",
+          "impact": "Negative",
+          "implication": "If inflation keeps borrowing costs elevated, households may trim discretionary travel. Intel and General Fusion could also face higher financing costs for capital projects.",
+          "sources": [
+            {
+              "label": "US Bureau of Economic Analysis",
+              "date": "2026-12-23",
+              "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
+            }
+          ]
+        },
+        {
+          "companies": [
+            "DAL"
+          ],
+          "industries": [
+            "Airlines"
+          ],
+          "type": "Industry",
+          "status": "Market report",
+          "headline": "Brent falls nearly 3% as immediate supply fears ease",
+          "development": "Brent traded at $91.15 a barrel at 14:07 GMT, down 2.93%, after the US ruled out immediate military action against Iran.",
+          "impact": "Positive",
+          "implication": "Delta’s fuel bill could fall if jet fuel prices follow crude. Refining margins and the timing of fuel purchases will affect any savings.",
+          "sources": [
+            {
+              "label": "Reuters via Euronext",
+              "date": "2026-12-23",
+              "url": "https://live.euronext.com/en/financial-news/oil-prices-fall-after-trump-rules-out-immediate-military-action-against-iran"
+            }
+          ]
+        }
+      ],
+      "catalysts": [
+        {
+          "date": "2027-01-08",
+          "label": "TSMC December sales",
+          "url": "https://investor.tsmc.com/english/financial-calendar"
+        },
+        {
+          "date": "2027-01-14",
+          "label": "TSMC Q4 results",
+          "url": "https://investor.tsmc.com/english/financial-calendar"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "closeDate": "2026-12-22",
+      "quotes": {
+        "NVDA": {
+          "close": 134.93,
+          "change": -4.6,
+          "trend": [132.82, 125.57, 127.53, 123.62, 119.22, 123.28, 137.77, 141.22, 141.44, 134.93]
+        },
+        "AMSC": {
+          "close": 25.74,
+          "change": -1.49,
+          "trend": [25.41, 23.35, 23.98, 23.55, 23.43, 24.81, 26.54, 26.61, 26.13, 25.74]
+        },
+        "ASML": {
+          "close": 1254,
+          "change": -3.2,
+          "trend": [1200, 1185, 1214.8, 1214.6, 1197.4, 1226, 1299, 1322.6, 1295.4, 1254]
+        },
+        "BKNG": {
+          "close": 152.83,
+          "change": 1.04,
+          "trend": [155.42, 151.58, 155.47, 151.4, 146.51, 146.09, 148.21, 153.22, 151.25, 152.83]
+        },
+        "DAL": {
+          "close": 82.29,
+          "change": 0.1,
+          "trend": [82.14, 80.16, 85.58, 81.72, 80.37, 79.4, 80.11, 81.65, 82.21, 82.29]
+        },
+        "EXPE": {
+          "close": 239.17,
+          "change": 1.01,
+          "trend": [259.61, 248.29, 256.17, 240.74, 228.86, 229.88, 233.66, 234.95, 236.78, 239.17]
+        },
+        "GFUZ": {
+          "close": 4.68,
+          "change": 5.64,
+          "trend": [3.82, 3.83, 4.16, 4.78, 4.79, 4.78, 4.53, 4.12, 4.43, 4.68]
+        },
+        "INTC": {
+          "close": 56.87,
+          "change": -3.94,
+          "trend": [57.55, 53.28, 54.65, 51.86, 51.32, 53.65, 58.59, 58.8, 59.2, 56.87]
+        },
+        "MU": {
+          "close": 773.92,
+          "change": -3.26,
+          "trend": [739.08, 709.77, 756.75, 739.65, 743.26, 801.79, 859.81, 806.37, 800, 773.92]
+        },
+        "PDD": {
+          "close": 89.33,
+          "change": 1.81,
+          "trend": [89.12, 87.46, 91.52, 86.08, 87.45, 86.53, 86.29, 87.51, 87.74, 89.33]
+        },
+        "SNDK": {
+          "close": 86.34,
+          "change": -6,
+          "trend": [93.42, 85.43, 85.59, 86.2, 82.25, 92.01, 96.55, 92.32, 91.85, 86.34]
+        },
+        "TSFA": {
+          "close": 324,
+          "change": -2.11,
+          "trend": [309.5, 304, 308, 304, 296, 310, 332.5, 335, 331, 324]
+        },
+        "TSLA": {
+          "close": 392.16,
+          "change": 0.16,
+          "trend": [349.02, 347.87, 349.17, 362.57, 366.18, 363.56, 376.03, 393.33, 391.54, 392.16]
+        },
+        "XPEV": {
+          "close": 9.9,
+          "change": -1.79,
+          "trend": [7.97, 8.54, 8.91, 9.22, 8.91, 8.62, 8.82, 9.35, 10.08, 9.9]
+        }
+      },
+      "stories": [
+        {
+          "companies": [
+            "ASML",
+            "NVDA",
+            "TSFA",
+            "INTC"
+          ],
+          "industries": [
+            "Chipmaking equipment & foundries",
+            "AI & semiconductors"
+          ],
+          "type": "Industry",
+          "status": "Legislation",
+          "headline": "US chip bill extends export scrutiny to equipment suppliers",
+          "development": "Congress backed restrictions covering AI chip exports, tracking and sales of chipmaking equipment to China. Reuters reported that equipment suppliers could face wider exposure.",
+          "impact": "Negative",
+          "implication": "Limits on tool sales could reduce ASML’s addressable market. The incremental effect on Nvidia may be smaller because earlier controls already restricted sales.",
+          "sources": [
+            {
+              "label": "Reuters via Investing.com",
+              "date": "2026-12-22",
+              "url": "https://www.investing.com/news/stock-market-news/analysisnew-us-chip-bill-threatens-to-widen-tech-war-pain-to-suppliers-allies-5101451"
+            }
+          ]
+        },
+        {
+          "companies": [
+            "GFUZ"
+          ],
+          "industries": [
+            "Fusion energy"
+          ],
+          "type": "Company",
+          "status": "Analyst opinion",
+          "headline": "H.C. Wainwright starts coverage of General Fusion",
+          "development": "The broker initiated research on General Fusion on 22 December. Its valuation rests on assumptions about the path to commercial fusion.",
+          "impact": "Mixed",
+          "implication": "New coverage may attract investors. The research adds no experimental evidence about plasma performance or commercial electricity production.",
+          "sources": [
+            {
+              "label": "Investing.com",
+              "date": "2026-12-22",
+              "url": "https://www.investing.com/news/analyst-ratings/hc-wainwright-initiates-general-fusion-stock-with-buy-10-target-93CH-5100022"
+            }
+          ]
+        },
+        {
+          "companies": [
+            "DAL",
+            "EXPE",
+            "BKNG"
+          ],
+          "industries": [
+            "Airlines",
+            "Online travel"
+          ],
+          "type": "Industry",
+          "status": "Forecast",
+          "headline": "Storms threaten the US holiday travel peak",
+          "development": "The FAA projected more than 305,000 flights for 21–27 December. Storms were already disrupting US flights on 22 December.",
+          "impact": "Negative",
+          "implication": "Delta could face higher crew and rebooking costs. Itinerary changes could also increase support costs for Expedia and Booking Holdings.",
+          "sources": [
+            {
+              "label": "AeroTime",
+              "date": "2026-12-22",
+              "url": "https://www.aerotime.aero/articles/us-christmas-air-travel-winter-storms-faa-2026"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

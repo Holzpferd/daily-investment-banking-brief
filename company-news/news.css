@@ -1,0 +1,149 @@
+:root {
+  --ink: #102541;
+  --muted: #54687e;
+  --line: #dce4ec;
+  --blue: #215fb1;
+  --teal: #087562;
+  --paper: #f3f6fa;
+}
+* { box-sizing: border-box }
+body { margin: 0; color: var(--ink); background: var(--paper); font: 15px/1.5 system-ui, sans-serif }
+h1, h2, p { margin: 0 }
+h1, h2 { line-height: 1.2; letter-spacing: -.03em }
+a { color: var(--blue); text-decoration: none }
+a:hover { text-decoration: underline; text-underline-offset: 3px }
+button, input, select { font: inherit; color: inherit; min-width: 0 }
+button, select { cursor: pointer }
+button { border: none; background: none; padding: 0; font-weight: 600 }
+:focus-visible { outline: 3px solid #439bef; outline-offset: 2px }
+.shell { width: min(1180px, calc(100% - 64px)); margin-inline: auto }
+header { color: white; background: linear-gradient(110deg,#0c203d,#133355 72%,#10465c) }
+.masthead, .headline, .brand, nav, .feed-head, #types, .meta, .details, .impact, .sources, .tickers, #clear {
+  display: flex; align-items: center; gap: 10px;
+}
+.masthead, .headline, .feed-head, .details { justify-content: space-between }
+.masthead { border-bottom: 1px solid #ffffff29; min-height: 68px }
+.brand { font-size: 21px; font-weight: 740; letter-spacing: -.04em }
+nav { gap: 28px; font-size: 14px; font-weight: 550 }
+nav a { padding: 23px 0 20px; border-bottom: 3px solid transparent; color: #c3d5e9 }
+nav a[aria-current] { color: white; border-color: #68dfcb }
+.headline { padding-block: 33px 61px }
+h1 { font-size: clamp(30px, 3.6vw, 46px); letter-spacing: -.043em }
+#scope { color: #c4d7e8; margin-top: 8px; word-spacing: 1px; white-space: pre-wrap }
+.edition, .search { position: relative; min-width: 0 }
+label svg { position: absolute; top: 50%; left: 14px; transform: translateY(-50%); pointer-events: none }
+select, input {
+  width: 100%; height: 44px; padding: 0 13px; border: 1px solid #c9d4e0; border-radius: 8px;
+  background: white; font-size: 14px; text-overflow: ellipsis;
+}
+select {
+  appearance: none; padding-right: 34px; font-weight: 550;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23576a80' stroke-width='1.6'/%3E%3C/svg%3E");
+  background-position: right 13px center; background-repeat: no-repeat; background-size: 12px;
+}
+.edition select { color: white; padding-left: 43px; background-color: #ffffff0d; background-image: none; border-color: #ffffff57; min-width: 183px }
+.edition option { color: var(--ink); background: white }
+.edition::after {
+  content: ''; position: absolute; top: 40%; right: 15px; width: 7px; height: 7px;
+  border: solid white; border-width: 0 2px 2px 0; transform: rotate(45deg); pointer-events: none;
+}
+.search { color: var(--muted) }
+input { padding-left: 43px; color: var(--ink) }
+input::placeholder { color: #65768b }
+#status, noscript { display: block; padding: 36px 0 }
+[hidden] { display: none !important }
+#filters, .panel, article, .empty {
+  background: white; border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 2px 5px #12345c04;
+}
+#filters {
+  display: grid; grid-template-columns: 1.6fr 1fr 1fr auto; gap: 12px;
+  padding: 17px 20px; margin: -35px 0 26px; box-shadow: 0 5px 18px #10345a0d;
+}
+#clear { color: var(--muted); gap: 6px; font-size: 14px; padding: 0 8px }
+#clear:hover, #types button:hover, .quote button:hover, .empty button { color: var(--blue) }
+.columns { display: grid; grid-template-columns: minmax(0, 1fr) 365px; gap: 24px }
+.feed-head { border-bottom: 1px solid #ccd8e5; margin-bottom: 16px }
+#types { gap: 24px }
+#types button { border-bottom: 3px solid transparent; padding: 7px 0 13px; color: var(--muted) }
+#types button[aria-pressed=true] { border-color: var(--blue); color: var(--blue) }
+#count, .sub, .hint, footer { font-size: 13px; color: var(--muted) }
+#count { padding-bottom: 6px }
+article, .empty { padding: 22px 24px 19px; margin-bottom: 16px; overflow-wrap: anywhere }
+.meta, .details, .sources, .tickers { flex-wrap: wrap; font-size: 12px; font-weight: 550; color: var(--muted) }
+.kind { font-weight: 700; font-size: 11px; text-transform: uppercase; letter-spacing: .06em; padding: 3px 8px; border-radius: 5px }
+.company { background: #e7efff; color: #1d56a1 }
+.industry { background: #dbf5f0; color: #006855 }
+.status { margin-left: auto }
+article h2, .empty h2 { font-size: clamp(21px, 2vw, 25px); margin: 12px 0 9px }
+article p, .empty p { color: #374c61; line-height: 1.6 }
+.assessment { margin-top: 15px; border-left: 3px solid #5684b8; background: #f3f7fc; border-radius: 0 7px 7px 0; padding: 12px 16px; font-size: 14px }
+.impact { margin-bottom: 5px; font-size: 13px }
+.badge { font-size: 12px; padding: 2px 8px; border-radius: 6px; font-weight: 650 }
+.mixed { background: #ffedc7; color: #865007 }
+.positive, .up { --tone: #037457; --tint: #e0f6ef }
+.negative, .down { --tone: #b33245; --tint: #fff0f1 }
+.positive, .negative, .quote span { color: var(--tone); background: var(--tint) }
+.details { margin-top: 16px }
+.tickers { gap: 6px }
+.tickers button { padding: 4px 8px; border-radius: 5px; background: #eef2f6; color: #364e6a; letter-spacing: .02em }
+.tickers button:is(:hover,[aria-pressed=true]) { background: #204a7a; color: white }
+.sources { gap: 6px 14px }
+.sources time { margin-left: 6px; font-weight: 400 }
+.empty { text-align: center; padding-block: 50px }
+.empty button { margin-top: 20px }
+.panel { padding: 19px 18px; margin-bottom: 18px }
+.panel h2 { font-size: 20px }
+.sub { margin: 4px 0 12px }
+.quote {
+  display: grid; grid-template-columns: minmax(0,1fr) 52px 72px 63px; gap: 7px;
+  align-items: center; border-top: 1px solid #e6ebf1; padding: 10px 0;
+  font-size: 13px; font-variant-numeric: tabular-nums;
+}
+.quote button { text-align: left; font-weight: 720 }
+.quote small { display: block; color: var(--muted); font-weight: 400; font-size: 11px; line-height: 1.25 }
+.quote button[aria-pressed=true] { text-decoration: underline; color: var(--blue) }
+.quote .missing { grid-column: 2 / -1; text-align: right }
+.quote svg { width: 100%; stroke: var(--tone, #607280); stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; fill: none }
+.quote a { color: var(--ink); text-align: right; font-weight: 550 }
+.quote span { font-weight: 650; text-align: center; font-size: 12px; border-radius: 5px; padding: 4px 0 }
+.hint { margin-top: 9px; font-size: 12px }
+#calendar a { display: flex; gap: 14px; margin-top: 13px; font-size: 13px; font-weight: 550 }
+#calendar span { color: var(--muted) }
+footer { padding: 20px 0 45px }
+@media (max-width: 1000px) {
+  .shell { width: calc(100% - 36px) }
+  .columns { grid-template-columns: minmax(0,1fr) 318px; gap: 15px }
+  .quote { grid-template-columns: minmax(0,1fr) 40px 68px 59px; gap: 4px }
+  .panel { padding: 16px 13px }
+  #filters { grid-template-columns: repeat(2,minmax(0,1fr)) }
+  #clear { justify-content: center }
+  .status { margin-left: 0 }
+}
+@media (max-width: 780px) {
+  .columns { grid-template-columns: minmax(0,1fr) }
+  .masthead, .headline { align-items: start; flex-direction: column }
+  .masthead { padding-top: 14px; gap: 0 }
+  nav { width: 100%; justify-content: space-between; font-size: clamp(11px,3.2vw,14px); gap: 6px }
+  nav a { padding: 14px 0 10px }
+  .headline { padding: 23px 0 52px; gap: 14px }
+  #scope { font-size: 13px; word-spacing: 0; white-space: normal }
+  .edition select { height: 40px }
+  #filters { padding: 12px; gap: 9px; margin-bottom: 14px }
+  .search { grid-column: 1 / -1 }
+  #clear { grid-column: 1 / -1; min-height: 32px }
+  article { padding: 17px }
+  .quote { grid-template-columns: minmax(0,1fr) 15% 72px 60px }
+  #types { gap: 15px; font-size: 14px }
+  .meta { gap: 7px }
+  .assessment { padding: 10px 12px }
+}
+@media (max-width: 440px) {
+  .shell { width: calc(100% - 24px) }
+  select, input { font-size: 13px }
+  select { padding-left: 9px; padding-right: 25px; background-position: right 8px center }
+  .impact { flex-wrap: wrap; gap: 5px }
+  #types { gap: 12px; font-size: 13px }
+  #count { font-size: 12px }
+  .quote { grid-template-columns: minmax(0,1fr) 12% 65px 58px }
+  .quote small { overflow-wrap: anywhere }
+}

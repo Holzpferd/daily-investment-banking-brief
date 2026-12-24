@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Company &amp; industry news · Daily Brief</title>
+  <link rel="stylesheet" href="news.css">
+  <script defer src="news.js"></script>
+</head>
+<body>
+  <header>
+    <div class="shell">
+      <div class="masthead">
+        <div class="brand">
+          <svg width="33" height="29" viewBox="0 0 33 29" fill="none" aria-hidden="true">
+            <path d="M2 22V14 M10 22V10 M18 22V14 M26 22V6" stroke="#68dfcb" stroke-width="4"/>
+            <path d="M1 10 10 4 18 8 30 1" stroke="#68dfcb" stroke-width="2.3"/>
+          </svg>
+          Daily Brief
+        </div>
+        <nav aria-label="Briefings">
+          <a href="../">Investment banking</a>
+          <a href="../stocks/">Value stocks</a>
+          <a href="./" aria-current="page">Company news</a>
+        </nav>
+      </div>
+      <div class="headline">
+        <div>
+          <h1>Company &amp; industry news</h1>
+          <p id="scope">Daily market briefing</p>
+        </div>
+        <label class="edition">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 2v6M17 2v6M3 11h18"/>
+          </svg>
+          <select id="edition" aria-label="Briefing edition" disabled></select>
+        </label>
+      </div>
+    </div>
+  </header>
+  <main class="shell">
+    <noscript>Enable JavaScript to browse this archive.</noscript>
+    <p id="status" role="status">Loading editions…</p>
+    <div id="dashboard" hidden>
+      <form id="filters" role="search">
+        <label class="search">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/>
+          </svg>
+          <input type="search" id="query" placeholder="Search headlines, tickers or keywords" aria-label="Search news">
+        </label>
+        <select id="company" aria-label="Company"><option value="">All companies</option></select>
+        <select id="industry" aria-label="Industry"><option value="">All industries</option></select>
+        <button id="clear" type="reset">
+          <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M4 10a8 8 0 1 1 1 7M4 4v6h6"/>
+          </svg>Reset
+        </button>
+      </form>
+      <div class="columns">
+        <section aria-label="Material developments">
+          <div class="feed-head">
+            <div id="types" role="group" aria-label="Story type">
+              <button type="button" data-type="" aria-pressed="true">All news</button>
+              <button type="button" data-type="Company" aria-pressed="false">Company</button>
+              <button type="button" data-type="Industry" aria-pressed="false">Industry</button>
+            </div>
+            <span id="count" role="status"></span>
+          </div>
+          <div id="stories"></div>
+        </section>
+        <aside aria-label="Market data">
+          <section class="panel">
+            <h2>Watchlist</h2>
+            <p class="sub" id="session"></p>
+            <div id="prices"></div>
+          </section>
+          <section id="calendar" class="panel" hidden></section>
+        </aside>
+      </div>
+      <footer>Market implications are editorial assessments. Price changes reflect the trading session shown. They do not establish what caused a move.</footer>
+    </div>
+  </main>
+</body>
+</html>
